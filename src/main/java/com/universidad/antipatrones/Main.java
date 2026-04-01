@@ -13,9 +13,12 @@ public class Main {
             new Pedido("P005", "ESTANDAR", 100.0, null)
         );
 
-        ProcesadorPedidos procesador = new ProcesadorPedidos();
-        for (Pedido pedido : pedidos) {
-            procesador.procesarPedido(pedido);
-        }
+        SelectorEstrategia selector = new SelectorEstrategia();
+        
+        pedidos.forEach(pedido -> {
+            EstrategiaDescuento estrategia = selector.obtenerEstrategia(pedido.getTipoCliente());
+            ComandoPedido comando = new ComandoProcesarPedido(pedido, estrategia);
+            comando.ejecutar();
+        });
     }
 }
