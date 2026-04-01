@@ -1,4 +1,4 @@
-﻿package com.universidad.antipatrones;
+package com.universidad.antipatrones;
 
 public class ComandoProcesarPedido implements ComandoPedido {
     private Pedido pedido;

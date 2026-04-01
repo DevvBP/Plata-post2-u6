@@ -1,4 +1,4 @@
-﻿package com.universidad.antipatrones;
+package com.universidad.antipatrones;
 
 public interface EstrategiaDescuento {
     double calcular(Pedido pedido);

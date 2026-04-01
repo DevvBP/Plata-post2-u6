@@ -1,4 +1,4 @@
-﻿package com.universidad.antipatrones;
+package com.universidad.antipatrones;
 
 import java.util.HashMap;
 import java.util.Map;

@@ -1,4 +1,4 @@
-﻿package com.universidad.antipatrones;
+package com.universidad.antipatrones;
 
 import java.util.Arrays;
 import java.util.List;

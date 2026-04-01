@@ -1,4 +1,4 @@
-﻿package com.universidad.antipatrones;
+package com.universidad.antipatrones;
 
 public class DescuentoEstandar implements EstrategiaDescuento {
     @Override
